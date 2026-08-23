@@ -9,7 +9,7 @@ gem "rails", "~> 8.0.0"
 gem "nokogiri", '~> 1.18.8', require: false
 
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.3.5"
+gem "pg", "~> 1.5"
 gem "sqlite3", "~> 2.1"
 
 # Use the Puma app server [https://github.com/puma/puma]
